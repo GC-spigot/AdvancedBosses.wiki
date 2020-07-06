@@ -2,6 +2,7 @@
 |--------------|-------------------------|
 |PARTICLE||
 |STEAL_HEALTH||
+|FLOATING_HOLOGRAM||
 |WAIT||
 |MESSAGE||
 |SPAWN_GUARD||
