@@ -1,6 +1,7 @@
 | Effect        | Description            |  
 |--------------|-------------------------|
 |PARTICLE||
+|PARTICLE_BURST||
 |STEAL_HEALTH||
 |FLOATING_HOLOGRAM||
 |WAIT||
