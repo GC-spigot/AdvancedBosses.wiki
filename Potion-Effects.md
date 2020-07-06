@@ -1,7 +1,5 @@
 ## Potion Effect List per Minecraft Version
 
-***
-
 
 **1.8.x**: https://helpch.at/docs/1.8.8/index.html?org/bukkit/potion/PotionEffectType.html
 
