@@ -2,6 +2,7 @@
 |--------------|-------------------------|
 |PARTICLE||
 |PARTICLE_BURST||
+|PARTICLE_TORNADO||
 |STEAL_HEALTH||
 |FLOATING_HOLOGRAM||
 |WAIT||
